@@ -1,0 +1,18 @@
+# ID item palu dari ItemsAdder (format namespace:id).
+# Samakan persis dengan item palu yang kamu buat di ItemsAdder.
+hammer-id: "namespace:enchant_hammer"
+
+# Enchant yang tidak boleh dicabut (format namespace:nama).
+blacklist:
+  - minecraft:binding_curse
+  - minecraft:vanishing_curse
+
+menu-title: "<dark_gray>Pilih enchant yang diambil"
+menu-lore: "<gray>Klik untuk mengambil enchant ini"
+
+messages:
+  no-enchants: "<red>Item ini tidak punya enchant yang bisa diambil."
+  done: "<green>Enchant berhasil diambil jadi enchanted book."
+  cancelled: "<yellow>Dibatalkan, palu dikembalikan."
+  changed: "<red>Item berubah, palu dikembalikan."
+  reloaded: "<green>Config EnchantHammer di-reload."

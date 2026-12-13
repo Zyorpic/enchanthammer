@@ -1,0 +1,15 @@
+name: EnchantHammer
+version: 1.0.0
+main: id.enchanthammer.EnchantHammerPlugin
+api-version: '1.21'
+description: Palu sekali pakai untuk mengambil satu enchant dari item jadi enchanted book.
+softdepend: [ItemsAdder, ExcellentEnchants]
+commands:
+  enchanthammer:
+    description: Reload config EnchantHammer
+    usage: /enchanthammer reload
+    permission: enchanthammer.admin
+permissions:
+  enchanthammer.admin:
+    description: Boleh reload config
+    default: op
